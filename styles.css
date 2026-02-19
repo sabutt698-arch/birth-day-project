@@ -1,0 +1,115 @@
+
+@font-face {
+    src: url("/Hidgard-Conquer.ttf");
+    font-family: Hidgard;
+}
+
+body {
+    text-align: center;
+    font-family: 'Hidgard';
+    background: linear-gradient(#a2d2ff, #EFB0C9);
+    color: #1c4595;
+    background-image: url("images/Goku.webp");
+    background-size: cover;
+    background-position: center;
+    
+   
+}
+
+h1, h2, h3, h4, p {
+    text-shadow: 0 0 5px #F3E603;
+}
+
+#bff-img {
+    width: 150px;
+    border-radius: 50%;
+    border: 6px solid #1c4595;
+    margin-bottom: 10px;
+}
+
+#bday-age {
+    background: #e76a24;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+
+#bday-date {
+    margin: 0;
+    background: #e76a24;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+#gift-img-cheers {
+    height: 200px;
+}
+
+.gift-img {
+    margin: 20px auto;
+    max-width: 500px;
+    height: 300px;
+    background-image: url("images/dragon-ball.png");
+    background-size: cover;
+
+}
+
+#gift-img-happy:hover {
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeTE0YmU5NzZnNWprbGpna3hkMGx0dzJtOG0xd3RiNXkxZmJuajJ4OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/M3P2JjMnwOaZ2/giphy.gif");
+}
+
+#gift-img-hot:hover {
+    background-image: url("https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWQzNGFhMGhiNTQ0NzJpNHIxcGxvcDRqaXk1a2U0cHE3anY5dG4yZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/12wsnLPJcC6o92/giphy.gif");
+}
+
+#gift-img-genius:hover {
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXBwMHI5dGp3bzlvYW1rZ2c5Yzh5bzRqMG1pN25zdTc5OWl1enM5eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SW0HJissJ7OpJTB154/giphy.gif");
+}
+
+#gift-img-badass:hover {
+    background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ29nNTVudXQ2N3NvMmJ3YTY0OWY1YXZ5bmw0ZXl3aXBuOTZ2eGxxaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pVqTanxvaY4pmkKKA6/giphy.gif");
+}
+
+#gift-img-cheers:hover {
+    background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWR2MmljNXR2cmtxa3p5MHN3ajBvanB5YmxsaXFmbXBsNDlzMjB1eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/JMNrPrPoUlIv1zdMTa/giphy.gif");
+}
+
+#footer {
+    font-style: italic;
+    width: 400px;
+    margin: 40px auto 20px;
+}
+
+a {
+    color: white;
+}
+
+/* 
+Add the footer paragraph according to the design. 
+Configure the anchor tag to open the link in a new tab.
+Forgotten how to do it? Google it! 
+
+Link: 
+https://scrimba.com/learn/htmlandcss
+
+Text:
+Want to create your own Birthday GIFt site? Take this HTML & CSS course.
+*/
